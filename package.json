@@ -1,0 +1,19 @@
+{
+  "name": "zapo-easypanel-teste",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "App casca minimo para testar a biblioteca zapo-js no EasyPanel (QR via web + bot ping/pong)",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "zapo-js": "^1.7.1",
+    "@zapo-js/store-sqlite": "^1.1.0",
+    "better-sqlite3": "^13.0.3",
+    "qrcode": "^1.5.4"
+  }
+}

@@ -1,0 +1,9 @@
+# Dependências (reinstaladas no build do EasyPanel via Dockerfile)
+node_modules/
+
+# Sessão do WhatsApp / credenciais — NUNCA versionar
+.auth/
+
+# Logs
+*.log
+npm-debug.log*
